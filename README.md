@@ -2,6 +2,12 @@
 
 A modern, responsive profile page built with React, Vite, and Framer Motion, featuring smooth animations and an elegant dark theme.
 
+🔗 **Repository**: [https://github.com/code-jhon/demo-framer-motion](https://github.com/code-jhon/demo-framer-motion)
+
+## 📺 Live Demo
+
+View the live application: [Demo Framer Motion Profile](https://demo-framer-motion.vercel.app) *(Deploy to see live URL)*
+
 ## 🚀 Project Overview
 
 This is an interactive profile page showcasing advanced Framer Motion animations with a professional design. The page features a coin-flip animation effect on the profile image, smooth page transitions, and a carefully curated color palette for optimal visual appeal.
@@ -59,8 +65,8 @@ framer-motion-demo/
 
 1. **Clone the repository**
 ```bash
-git clone <repository-url>
-cd framer-motion-demo
+git clone git@github.com:code-jhon/demo-framer-motion.git
+cd demo-framer-motion
 ```
 
 2. **Install dependencies**
